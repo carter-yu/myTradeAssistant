@@ -7,7 +7,7 @@ Created on Sun Feb  4 10:48:59 2018
 
 #import time
 import datetime
-import mechanicalsoup
+import requests # Replaced mechanicalsoup with requests for robust JSON APIs
 
 import sys
 sys.path.append('../')
