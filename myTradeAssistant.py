@@ -1,3 +1,10 @@
+"""
+Genie Code Review (2026-03-31):
+- TODO: Add type hinting to method signatures.
+- TODO: Replace global lists with config files.
+- TODO: Migrate to built-in logging module instead of print statements.
+- WARNING: Web scraping functions might break if target site DOM changes. Consider API alternatives.
+"""
 # -*- coding: utf-8 -*-
 """
 Created on Sat Feb  3 15:13:24 2018
